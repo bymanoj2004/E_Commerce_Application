@@ -1,0 +1,89 @@
+/* Write your CSS here */
+.cart-summary-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 32px;
+  padding-left: 10px;
+}
+
+.order-total-label {
+  color: #616e7c;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  margin-right: 8px;
+  line-height: 1.5;
+}
+
+.order-total-value {
+  color: #171f46;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 0px;
+  margin-bottom: 8px;
+}
+
+.total-items {
+  color: #616e7c;
+  font-family: 'Roboto';
+  font-size: 16px;
+  margin: 0px;
+  margin-bottom: 24px;
+}
+
+.checkout-button {
+  color: #ffffff;
+  background-color: #0b69ff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
+}
+
+.d-sm-none {
+  display: none;
+}
+
+.d-lg-none {
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-summary-container {
+    align-items: flex-end;
+    padding-left: 0px;
+  }
+
+  .order-total-value {
+    font-size: 32px;
+  }
+
+  .order-total-label {
+    font-size: 24px;
+  }
+
+  .total-items {
+    font-size: 20px;
+  }
+
+  .checkout-button {
+    width: 300px; 
+  }
+
+  .d-sm-none {
+    display: block;
+  }
+
+  .d-lg-none {
+    display: none;
+  }
+}
